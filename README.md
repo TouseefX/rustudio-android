@@ -1,3 +1,6 @@
+this is no longer being worked on I'm focusing on others projects
+
+
 <p align="center">
   <img src="assets/icons/rustudio-256.png" width="128" alt="rustudio icon">
 </p>

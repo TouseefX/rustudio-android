@@ -1,4 +1,4 @@
-this is no longer being worked on I'm focusing on others projects
+this is no longer being worked on I'm focusing on others projects such as rove-android a client that can join roblox servers in native rust
 
 
 <p align="center">
